@@ -1,0 +1,22 @@
+:root{
+    /* --bg1: #b06f62;
+    --bg2: #4977db;
+    --bg3: #0b100f;
+*/
+--pcolour:#f38b15;
+--seccolour:#2c3e50;
+--spacing-unit:20px;
+--font-size-base:16px;
+--bg1:#f0f0f0;
+}
+body{
+    font-size:var(--font-size-base);
+    background-color:var(--bg1);
+    color:var(--pcolour);
+}
+.container{
+    padding:var(--spacing-unit);
+    margin:var(--spacing-unit);
+    background-color:var(--seccolour);
+    color:var(--pcolour);
+}
